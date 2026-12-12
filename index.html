@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Villa Kakaw — Crocante por fora, cremosa por dentro! Fatia de Torta de Cookie (R$ 13,50), Fatia de Empadão (R$ 15,50), Coca-Cola 200 ml (R$ 3,50), Adicional de bola de Sorvete de Creme e Combos.">
+    <title>Villa Kakaw | Torta de Cookie e Empadão Artesanal</title>
+
+    <!-- Folha de Estilos Principal -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Pacifico&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- 1. CABEÇALHO E NAVEGAÇÃO PRINCIPAL -->
+    <header class="cabecalho">
+
+        <a href="#inicio" class="logo" aria-label="Villa Kakaw, voltar ao início">
+            <i class="fa-solid fa-cookie-bite" aria-hidden="true"></i>
+            <span class="logo-titulo">Villa <span>Kakaw</span></span>
+        </a>
+
+        <nav class="menu-principal" aria-label="Navegação principal">
+            <a href="#inicio">Início</a>
+            <a href="#categorias">Categorias</a>
+            <a href="#cardapio">Cardápio</a>
+            <a href="#combos">Combos</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#encomendas">Encomendas</a>
+        </nav>
+
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main>
+
+        <!-- 2. HERO BANNER -->
+        <section class="banner" id="inicio" aria-labelledby="titulo-principal">
+
+            <div class="banner-grid">
+
+                <div class="banner-texto">
+
+                    <h1 id="titulo-principal" class="titulo-hero">
+                        Crocante por fora,
+                        <span>cremosa por dentro!</span>
+                    </h1>
+
+                    <p class="descricao">
+                        Qualidade, sabor e muito amor em cada pedaço! Experimente nossa <strong>Torta de Cookie</strong>
+                        recheada com muito chocolate e nosso <strong>Empadão artesanal</strong>, acompanhados de
+                        Coca-Cola 200 ml gelada ou adicional de bola de Sorvete de Creme.
+                    </p>
+
+                    <div class="banner-precos" aria-label="Preços do cardápio">
+                        <div class="pilula-preco">
+                            Fatia Torta de Cookie: <strong>R$ 13,50</strong>
+                        </div>
+                        <div class="pilula-preco">
+                            Fatia Empadão: <strong>R$ 15,50</strong>
+                        </div>
+                        <div class="pilula-preco">
+                            Combo Fatia + Coca 200 ml: <strong>a partir de R$ 15,00</strong>
+                        </div>
+                    </div>
+
+                    <div class="banner-botoes">
+                        <a href="#cardapio" class="botao-principal">
+                            Explorar Cardápio
+                            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                        </a>
+
+                        <a href="#encomendas" class="botao-secundario">
+                            Fazer Pedido
+                        </a>
+                    </div>
+
+                </div>
+
+                <div class="banner-imagem">
+                    <figure class="banner-moldura">
+                        <img src="img/combo-cookie-coca.jpeg" alt="Fatia de Torta de Cookie na embalagem acompanhada de Coca-Cola 200 ml — Combo R$ 15,00">
+                    </figure>
+
+                    <div class="selo-flutuante">
+                        <strong>Combo Fatia + Coca 200 ml por R$ 15,00</strong>
+                        <span>Garanta já o seu • Pedidos pelo WhatsApp (38) 9 9860-6414</span>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- 3. CATEGORIAS DO CATÁLOGO -->
+        <section class="secao" id="categorias" aria-labelledby="titulo-categorias">
+
+            <div class="titulo-secao">
+                <h2 id="titulo-categorias">
+                    <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                    Explore por Categoria
+                </h2>
+
+                <a href="#cardapio">
+                    Ver cardápio completo
+                    <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                </a>
+            </div>
+
+            <div class="categorias-grid">
+
+                <article class="categoria-card">
+                    <div class="categoria-icone" aria-hidden="true">
+                        <i class="fa-solid fa-cookie-bite"></i>
+                    </div>
+                    <h3>Tortas de Cookie</h3>
+                    <p class="categoria-descricao">Crocante por fora, cremosa por dentro, com gotas e recheio generoso de chocolate.</p>
+                    <a href="#cardapio" class="botao-card">
+                        Ver produtos
+                        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                    </a>
+                </article>
+
+                <article class="categoria-card">
+                    <div class="categoria-icone laranja" aria-hidden="true">
+                        <i class="fa-solid fa-utensils"></i>
+                    </div>
+                    <h3>Empadão Artesanal</h3>
+                    <p class="categoria-descricao">Fatia de empadão com massa leve e dourada, feita com muito carinho e sabor.</p>
+                    <a href="#cardapio" class="botao-card">
+                        Ver produtos
+                        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                    </a>
+                </article>
+
+                <article class="categoria-card">
+                    <div class="categoria-icone" aria-hidden="true">
+                        <i class="fa-solid fa-fire"></i>
+                    </div>
+                    <h3>Combos Especiais</h3>
+                    <p class="categoria-descricao">A combinação perfeita de fatia de cookie ou empadão com Coca-Cola 200 ml.</p>
+                    <a href="#combos" class="botao-card">
+                        Ver combos
+                        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                    </a>
+                </article>
+
+                <article class="categoria-card">
+                    <div class="categoria-icone roxo" aria-hidden="true">
+                        <i class="fa-solid fa-ice-cream"></i>
+                    </div>
+                    <h3>Bebidas &amp; Adicionais</h3>
+                    <p class="categoria-descricao">Coca-Cola 200 ml geladinha e adicional de bola de Sorvete de Creme.</p>
+                    <a href="#cardapio" class="botao-card">
+                        Ver opções
+                        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                    </a>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- 4A. CARDÁPIO PRINCIPAL -->
+        <section class="secao" id="cardapio" aria-labelledby="titulo-cardapio">
+
+            <div class="titulo-secao">
+                <h2 id="titulo-cardapio">
+                    <i class="fa-regular fa-star" aria-hidden="true"></i>
+                    Cardápio Principal
+                </h2>
+
+                <a href="#encomendas">
+                    Fazer pedido agora
+                    <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                </a>
+            </div>
+
+            <div class="produtos-grid">
+
+                <!-- PRODUTO 1 -->
+                <article class="produto-card">
+                    <div class="produto-imagem">
+                        <span class="desconto">Mais Pedido</span>
+                        <img src="img/fatia-cookie.jpeg" alt="Fatia de Torta de Cookie na embalagem transparente">
+                    </div>
+
+                    <span class="categoria-produto">Tortas de Cookie</span>
+                    <h3>Fatia Torta de Cookie</h3>
+                    <p class="produto-descricao">Nossa deliciosa torta de cookie, crocante por fora e cremosa por dentro, com muito chocolate!</p>
+
+                    <div class="produto-final">
+                        <div class="preco-bloco">
+                            <strong>R$ 13,50</strong>
+                            <span>fatia individual</span>
+                        </div>
+                        <a href="#encomendas" class="botao-pedir">
+                            Pedir
+                            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- PRODUTO 2 -->
+                <article class="produto-card">
+                    <div class="produto-imagem">
+                        <img src="img/fatia-empadao.jpeg" alt="Fatia de Empadão artesanal">
+                    </div>
+
+                    <span class="categoria-produto">Salgados</span>
+                    <h3>Fatia de Empadão</h3>
+                    <p class="produto-descricao">Fatia generosa de empadão artesanal dourado, recheio cremoso e tempero na medida certa.</p>
+
+                    <div class="produto-final">
+                        <div class="preco-bloco">
+                            <strong>R$ 15,50</strong>
+                            <span>fatia individual</span>
+                        </div>
+                        <a href="#encomendas" class="botao-pedir">
+                            Pedir
+                            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- PRODUTO 3 -->
+                <article class="produto-card">
+                    <div class="produto-imagem">
+                        <img src="img/coca-200ml.jpeg" alt="Garrafa de Coca-Cola Sabor Original 200 ml">
+                    </div>
+
+                    <span class="categoria-produto">Bebidas</span>
+                    <h3>Coca-Cola 200 ml</h3>
+                    <p class="produto-descricao">Coca-Cola Sabor Original 200 ml bem gelada — refrescância perfeita para acompanhar sua fatia!</p>
+
+                    <div class="produto-final">
+                        <div class="preco-bloco">
+                            <strong>R$ 3,50</strong>
+                            <span>garrafa 200 ml</span>
+                        </div>
+                        <a href="#encomendas" class="botao-pedir">
+                            Pedir
+                            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- PRODUTO 4 -->
+                <article class="produto-card">
+                    <div class="produto-imagem">
+                        <img src="img/bola-sorvete-creme.jpeg" alt="Fatia de Torta de Cookie com uma bola de Sorvete de Creme">
+                    </div>
+
+                    <span class="categoria-produto">Adicional</span>
+                    <h3>Bola de Sorvete de Creme</h3>
+                    <p class="produto-descricao">Deixe sua fatia de torta de cookie ainda mais especial com uma bola cremosa de Sorvete de Creme!</p>
+
+                    <div class="produto-final">
+                        <div class="preco-bloco">
+                            <strong>R$ 3,00</strong>
+                            <span>adicional na fatia</span>
+                        </div>
+                        <a href="#encomendas" class="botao-pedir">
+                            Pedir
+                            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- 4B. COMBOS PROMOCIONAIS -->
+        <section class="secao" id="combos" aria-labelledby="titulo-combos">
+
+            <div class="titulo-secao">
+                <h2 id="titulo-combos">
+                    <i class="fa-solid fa-fire" aria-hidden="true"></i>
+                    Combos Especiais
+                </h2>
+
+                <a href="#encomendas">
+                    Garanta já o seu
+                    <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                </a>
+            </div>
+
+            <div class="produtos-grid">
+
+                <!-- COMBO 1 -->
+                <article class="produto-card">
+                    <div class="produto-imagem">
+                        <span class="desconto">A combinação perfeita!</span>
+                        <img src="img/combo-cookie-coca.jpeg" alt="Fatia de Torta de Cookie com Coca-Cola 200 ml">
+                    </div>
+
+                    <span class="categoria-produto">Combo Doce</span>
+                    <h3>Combo Fatia Torta de Cookie + Coca</h3>
+                    <p class="produto-descricao">1 Fatia de Torta de Cookie recheada com chocolate + 1 Coca-Cola 200 ml gelada.</p>
+                    <p class="preco-antigo">R$ 17,00</p>
+
+                    <div class="produto-final">
+                        <div class="preco-bloco">
+                            <strong>R$ 15,00</strong>
+                            <span>fatia + coca 200 ml</span>
+                        </div>
+                        <a href="#encomendas" class="botao-pedir">
+                            Pedir
+                            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- COMBO 2 -->
+                <article class="produto-card">
+                    <div class="produto-imagem">
+                        <span class="desconto">Salgado + Refri</span>
+                        <img src="img/combo-empadao-coca.jpeg" alt="Combo Fatia de Empadão mais Coca-Cola 200 ml">
+                    </div>
+
+                    <span class="categoria-produto">Combo Salgado</span>
+                    <h3>Combo Fatia Empadão + Coca</h3>
+                    <p class="produto-descricao">1 Fatia de Empadão artesanal bem recheado + 1 Coca-Cola 200 ml gelada.</p>
+                    <p class="preco-antigo">R$ 19,00</p>
+
+                    <div class="produto-final">
+                        <div class="preco-bloco">
+                            <strong>R$ 17,00</strong>
+                            <span>empadão + coca 200 ml</span>
+                        </div>
+                        <a href="#encomendas" class="botao-pedir">
+                            Pedir
+                            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- COMBO 3 -->
+                <article class="produto-card">
+                    <div class="produto-imagem">
+                        <span class="desconto">Novo! Combo</span>
+                        <img src="img/combo-cookie-empadao-coca.jpeg" alt="Combo Cookie mais Empadão mais Coca-Cola 200 ml">
+                    </div>
+
+                    <span class="categoria-produto">Combo Completo</span>
+                    <h3>Combo Cookie + Empadão + Coca</h3>
+                    <p class="produto-descricao">1 Fatia Torta de Cookie + 1 Fatia de Empadão + 1 Coca-Cola 200 ml para matar a fome completa.</p>
+                    <p class="preco-antigo">R$ 32,50</p>
+
+                    <div class="produto-final">
+                        <div class="preco-bloco">
+                            <strong>R$ 30,00</strong>
+                            <span>salgado + doce + refri</span>
+                        </div>
+                        <a href="#encomendas" class="botao-pedir">
+                            Pedir
+                            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- COMBO 4 -->
+                <article class="produto-card">
+                    <div class="produto-imagem">
+                        <span class="desconto">Quente + Gelado</span>
+                        <img src="img/cookie-sorvete.jpeg" alt="Fatia de Torta de Cookie com bola de Sorvete de Creme">
+                    </div>
+
+                    <span class="categoria-produto">Sobremesa Especial</span>
+                    <h3>Fatia de Cookie + Bola de Sorvete</h3>
+                    <p class="produto-descricao">1 Fatia de Torta de Cookie (R$ 13,50) + 1 Adicional de Bola de Sorvete de Creme (R$ 3,00).</p>
+
+                    <div class="produto-final">
+                        <div class="preco-bloco">
+                            <strong>R$ 16,50</strong>
+                            <span>cookie + sorvete creme</span>
+                        </div>
+                        <a href="#encomendas" class="botao-pedir">
+                            Pedir
+                            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- 5. DESTAQUE / SOBRE A VILLA KAKAW (<aside>) -->
+        <aside class="secao-sobre" id="sobre" aria-labelledby="titulo-sobre">
+
+            <div class="sobre-grid">
+
+                <div class="sobre-conteudo">
+                    <span class="selo-sobre">Produção Artesanal</span>
+                    <h2 id="titulo-sobre">Qualidade, sabor e muito amor em cada pedaço! ♥</h2>
+                    <p class="sobre-texto">
+                        Na <strong>Villa Kakaw</strong>, cada fatia de torta de cookie e cada empadão são preparados
+                        artesanalmente com ingredientes selecionados para entregar massa dourada, crocância por fora
+                        e recheio cremoso por dentro.
+                    </p>
+
+                    <div class="pilares-grid">
+                        <div class="pilar-item">
+                            <i class="fa-solid fa-cookie-bite" aria-hidden="true"></i>
+                            <h3>Muito Chocolate</h3>
+                            <p>Massa amanteigada com gotas de chocolate e recheio cremoso que derrete.</p>
+                        </div>
+
+                        <div class="pilar-item">
+                            <i class="fa-solid fa-heart" aria-hidden="true"></i>
+                            <h3>Feito com Carinho</h3>
+                            <p>Receitas artesanais preparadas fresquinhas para cada dia de atendimento.</p>
+                        </div>
+
+                        <div class="pilar-item">
+                            <i class="fa-solid fa-box-open" aria-hidden="true"></i>
+                            <h3>Pronto para Comer</h3>
+                            <p>Embalagens individuais práticas para você aproveitar onde estiver.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sobre-destaque-card">
+                    <figure class="lab-foto">
+                        <img src="img/torta-cookie.jpeg" alt="Torta de cookie artesanal inteira recém-assada na forma">
+                    </figure>
+
+                    <h3>Horários de Atendimento &amp; Entregas</h3>
+                    <ul class="lista-condicoes">
+                        <li>
+                            <i class="fa-solid fa-calendar-days" aria-hidden="true"></i>
+                            <span><strong>Segunda a Sexta:</strong> das 15:00 às 18:00.</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-moon" aria-hidden="true"></i>
+                            <span><strong>Intervalo Noturno do IFTM:</strong> entregas durante o intervalo da noite.</span>
+                        </li>
+                        <li>
+                            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                            <span><strong>Pedidos pelo WhatsApp:</strong> (38) 9 9860-6414.</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-credit-card" aria-hidden="true"></i>
+                            <span><strong>Pagamento:</strong> Pix ou dinheiro.</span>
+                        </li>
+                    </ul>
+
+                    <a href="#encomendas" class="botao-principal">
+                        Garanta já o seu
+                        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                    </a>
+                </div>
+
+            </div>
+
+        </aside>
+
+        <!-- 6. FORMULÁRIO DE PEDIDO E ENCOMENDA -->
+        <section class="secao secao-contato" id="encomendas" aria-labelledby="titulo-encomendas">
+
+            <div class="contato-grid">
+
+                <div class="contato-info">
+                    <span class="selo-sobre">Faça já seu pedido!</span>
+                    <h2 id="titulo-encomendas">Garanta Já o Seu</h2>
+                    <p class="contato-descricao">
+                        Escolha suas fatias, adicionais ou combos no formulário ao lado e finalize sua reserva.
+                        Atendemos de segunda a sexta e no intervalo noturno do IFTM.
+                    </p>
+
+                    <div class="info-blocos">
+                        <div class="info-item">
+                            <i class="fa-solid fa-clock" aria-hidden="true"></i>
+                            <div>
+                                <h3>Horários de Atendimento</h3>
+                                <p>Segunda a Sexta — 15:00 às 18:00 e no intervalo noturno do IFTM.</p>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                            <div>
+                                <h3>WhatsApp Direto</h3>
+                                <p>(38) 9 9860-6414</p>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <i class="fa-solid fa-tags" aria-hidden="true"></i>
+                            <div>
+                                <h3>Combos a partir de R$ 15,00</h3>
+                                <p>Fatia de Cookie + Coca 200 ml (R$ 15,00) ou Empadão + Coca 200 ml (R$ 17,00).</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="formulario-pedido" action="#encomendas" method="post" aria-label="Formulário de pedido Villa Kakaw">
+
+                    <h3 class="titulo-formulario">Preencha seu Pedido</h3>
+
+                    <div class="form-duplo">
+                        <div class="campo-grupo">
+                            <label for="cliente-nome">Seu Nome *</label>
+                            <input type="text" id="cliente-nome" name="nome" placeholder="Ex.: Ana Clara Silva" required>
+                        </div>
+
+                        <div class="campo-grupo">
+                            <label for="cliente-whatsapp">WhatsApp *</label>
+                            <input type="tel" id="cliente-whatsapp" name="whatsapp" placeholder="Ex.: (38) 9 9860-6414" required>
+                        </div>
+                    </div>
+
+                    <div class="form-duplo">
+                        <div class="campo-grupo">
+                            <label for="horario-entrega">Horário / Local *</label>
+                            <select id="horario-entrega" name="horario" required>
+                                <option value="" selected disabled>Selecione uma opção</option>
+                                <option value="seg-sex-15-18">Segunda a Sexta — 15:00 às 18:00</option>
+                                <option value="intervalo-noturno-iftm">Intervalo Noturno do IFTM</option>
+                            </select>
+                        </div>
+
+                        <div class="campo-grupo">
+                            <label for="produto-escolhido">Produto ou Combo *</label>
+                            <select id="produto-escolhido" name="produto" required>
+                                <option value="fatia-cookie">Fatia Torta de Cookie — R$ 13,50</option>
+                                <option value="fatia-empadao">Fatia de Empadão — R$ 15,50</option>
+                                <option value="combo-cookie-coca">Combo Fatia Torta de Cookie + Coca 200 ml — R$ 15,00</option>
+                                <option value="combo-empadao-coca">Combo Fatia Empadão + Coca 200 ml — R$ 17,00</option>
+                                <option value="combo-cookie-empadao-coca">Combo Cookie + Empadão + Coca 200 ml — R$ 30,00</option>
+                                <option value="cookie-sorvete">Fatia de Cookie + Bola de Sorvete de Creme — R$ 16,50</option>
+                                <option value="coca-200ml">Coca-Cola 200 ml — R$ 3,50</option>
+                                <option value="adicional-sorvete">Adicional Bola de Sorvete de Creme — R$ 3,00</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-duplo">
+                        <div class="campo-grupo">
+                            <label for="quantidade">Quantidade *</label>
+                            <input type="number" id="quantidade" name="quantidade" min="1" max="20" value="1" required>
+                        </div>
+
+                        <div class="campo-grupo">
+                            <label for="pagamento">Forma de Pagamento</label>
+                            <select id="pagamento" name="pagamento">
+                                <option value="pix">Pix</option>
+                                <option value="dinheiro">Dinheiro</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="campo-grupo">
+                        <label for="observacoes">Observações (opcional)</label>
+                        <textarea id="observacoes" name="observacoes" rows="3" placeholder="Ex.: Adicional de bola de sorvete, endereço ou ponto de encontro..."></textarea>
+                    </div>
+
+                    <button type="submit" class="botao-enviar">
+                        Enviar Pedido
+                        <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+                    </button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- 7. RODAPÉ -->
+    <footer class="rodape">
+
+        <div class="footer-grid">
+
+            <!-- MARCA -->
+            <div class="footer-logo">
+                <h2>
+                    <i class="fa-solid fa-cookie-bite" aria-hidden="true"></i>
+                    Villa <span>Kakaw</span>
+                </h2>
+                <p>Torta de Cookie • Empadão • Combos</p>
+                <p class="footer-desc">
+                    Crocante por fora, cremosa por dentro! Qualidade, sabor e muito amor em cada pedaço.
+                </p>
+                <p class="carinho">Garanta já o seu! ♥</p>
+            </div>
+
+            <!-- CARDÁPIO RÁPIDO -->
+            <div class="footer-grupo">
+                <h3>Cardápio</h3>
+                <a href="#cardapio">Fatia Torta de Cookie — R$ 13,50</a>
+                <a href="#cardapio">Fatia de Empadão — R$ 15,50</a>
+                <a href="#cardapio">Coca-Cola 200 ml — R$ 3,50</a>
+                <a href="#cardapio">Bola de Sorvete de Creme — R$ 3,00</a>
+                <a href="#combos">Combos Especiais</a>
+            </div>
+
+            <!-- ATENDIMENTO -->
+            <div class="footer-grupo">
+                <h3>Atendimento</h3>
+                <a href="#encomendas">
+                    <i class="fa-regular fa-calendar" aria-hidden="true"></i>
+                    Segunda a Sexta: 15:00 às 18:00
+                </a>
+                <a href="#encomendas">
+                    <i class="fa-regular fa-clock" aria-hidden="true"></i>
+                    Intervalo noturno do IFTM
+                </a>
+                <a href="#encomendas">
+                    <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                    (38) 9 9860-6414
+                </a>
+            </div>
+
+            <!-- REDES -->
+            <div class="footer-grupo">
+                <h3>Faça já seu pedido!</h3>
+                <p class="footer-horario">WhatsApp: (38) 9 9860-6414</p>
+                <div class="redes">
+                    <a href="#encomendas" aria-label="WhatsApp Villa Kakaw">
+                        <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                    </a>
+                    <a href="#encomendas" aria-label="Instagram Villa Kakaw">
+                        <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            © 2026 Villa Kakaw. Todos os direitos reservados.
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
